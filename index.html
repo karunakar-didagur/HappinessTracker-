@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happiness Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Happiness Tracker</h1>
+      <button id="themeToggle">Change Theme</button>
+      <button id="bgToggle">Background</button>
+      <button id="soundToggle">Sound</button>
+    </header>
+
+    <section id="moodInput">
+      <h2>How are you feeling today?</h2>
+      <input type="range" id="moodRange" min="1" max="10" />
+      <textarea id="note" placeholder="Write about your day..."></textarea>
+      <button id="saveMood">Save</button>
+    </section>
+
+    <section id="history">
+      <h2>Your Mood History</h2>
+      <table id="historyTable">
+        <thead><tr><th>Date</th><th>Mood</th><th>Note</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="insights">
+      <h2>AI Insights</h2>
+      <p id="insightMsg">Your insights will appear here...</p>
+    </section>
+
+    <canvas id="moodChart"></canvas>
+  </div>
+
+  <script src="themes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
